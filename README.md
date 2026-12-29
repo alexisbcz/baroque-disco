@@ -6,7 +6,7 @@ This is the code behind [Generating music with Local AI (Ace Flash)](https://www
 
 | Horloge | Minuit | Laguna |
 | --- | --- | --- |
-| [![Horloge](covers/horloge.png)](https://youtu.be/sG4ZwXz2Opw) | [![Minuit](covers/minuit.png)](https://youtu.be/dL1L2uLBIPM) | [![Laguna](covers/laguna.png)](https://youtu.be/5zzeB1JD9gw) |
+| [![Horloge](covers/horloge.png)](https://youtu.be/Zz8dRKwsQn0) | [![Minuit](covers/minuit.png)](https://youtu.be/JsedV3WDcCQ) | [![Laguna](covers/laguna.png)](https://youtu.be/hYRt5eKZ_3w) |
 | Baroque French house | Dark space disco | Italian baroque pop |
 
 ## Make the music
@@ -42,12 +42,12 @@ They're plain text ([ABC notation](https://abcnotation.com)), so you can edit th
 
 ## Make the videos
 
-`video.sh` turns a track into a 720p video with a cover and a waveform. It needs `ffmpeg`, `rsvg-convert` and the Geist Mono font.
+`video.sh` turns a track into a 720p video with a cover and a waveform. The covers are drawn in code, in `cover.html`. You need `ffmpeg`, `jq` and Google Chrome (or set `CHROME` to another Chromium).
 
 ```bash
-./video.sh horloge-7.flac "Horloge" "Baroque French house" "#14243a" "#f2b872"
-./video.sh minuit-7.flac "Minuit" "Dark space disco" "#1a0f14" "#e8543f"
-./video.sh laguna-7.flac "Laguna" "Italian baroque pop" "#0f3a3d" "#f0d9a0"
+./video.sh horloge-7.flac "Horloge" "Baroque French house" clock
+./video.sh minuit-7.flac "Minuit" "Dark space disco" moon
+./video.sh laguna-7.flac "Laguna" "Italian baroque pop" lagoon
 ```
 
 Both scripts use zsh and were only tested on macOS.
